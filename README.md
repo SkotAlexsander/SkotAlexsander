@@ -124,11 +124,24 @@ o alarme **continua registrado no sistema operacional**.
 | **[Acervo](https://github.com/SkotAlexsander/acervo)**<br><sub>roda no PC</sub> | Organizador dos arquivos do celular. O mesmo código roda no PC com uma **memória de celular simulada** e no Android mexendo nos arquivos de verdade. A tela de Limpeza separa o que é seguro recuperar do que **precisa da sua leitura** — é a distinção que separa liberar espaço de perder coisa. |
 | **[Corpo](https://github.com/SkotAlexsander/corpo)**<br><sub>[▶ abrir e instalar](https://skotalexsander.github.io/corpo/)</sub> | Comida, água e treino. A meta de água vira **copos com horário**, e o plano não é guardado: é recalculado do que falta — por isso "agora não" redistribui sozinho. 165 alimentos com busca por apelido (miojo, refri, pf). |
 | **[Come-Come](https://github.com/SkotAlexsander/come-come)**<br><sub>[▶ jogar](https://skotalexsander.github.io/come-come/)</sub> | Labirinto com 244 pastilhas — o número do fliperama — e **quatro fantasmas com alvo próprio cada**. A bancada carrega o jogo num DOM falso e joga sozinha: alcance de toda pastilha, 12 minutos ao acaso, ciclo comer→olhos→casa. |
-| **[pixelmartins](https://github.com/SkotAlexsander/pixelmartins)**<br><sub>[▶ ver](https://skotalexsander.github.io/pixelmartins/)</sub> | O portfólio. Cinco páginas com endereço próprio, num arquivo só — dá para mandar o link de uma seção específica, e sem JavaScript as cinco aparecem em sequência. O fundo do tema escuro é poeira em três camadas que respondem ao ponteiro em profundidades diferentes, e o movimento é mola simulada, não curva: 2 KB de código no lugar dos 23 KB da biblioteca que faria o mesmo. |
+| **[pixelmartins](https://pixelmartins.com)**<br><sub>[▶ ver](https://pixelmartins.com)</sub> | O portfólio. Cinco páginas com endereço próprio, num arquivo só — dá para mandar o link de uma seção específica, e sem JavaScript as cinco aparecem em sequência. O fundo do tema escuro é poeira em três camadas que respondem ao ponteiro em profundidades diferentes, e o movimento é mola simulada, não curva: 2 KB de código no lugar dos 23 KB da biblioteca que faria o mesmo. |
 
 **Vitrola** e **Rotina** têm APK assinado para baixar. **Vitrola** e **Corpo**
 também instalam na tela de início direto do navegador. Nenhum deles manda dado para lugar
 nenhum — nem os que rodam no celular.
+
+---
+
+### ◤ Ferramentas e experimentos
+
+| | O que é |
+|---|---|
+| **[Anzol](https://github.com/SkotAlexsander/anzol)** | Baixador de vídeo e áudio com janela própria, em cima do yt-dlp: prévia do link, qualidade à escolha, playlist inteira e botão de cancelar. Python + Flask + pywebview. |
+| **[FileCity](https://github.com/SkotAlexsander/filecity)** | Gerenciador de arquivos que desenha o disco como uma cidade isométrica: altura do prédio é o tamanho do arquivo, cor da base é o tipo. React Three Fiber + Python. |
+| **[Lotus](https://github.com/SkotAlexsander/lotus)**<br><sub>[▶ abrir](https://skotalexsander.github.io/lotus/)</sub> | Protótipo navegável de um mapa de terapias holísticas: quem atende perto, quanto custa e se está aberto agora — os dois lados, cliente e terapeuta. |
+| **[Orion](https://github.com/SkotAlexsander/orion-assistente)** | Assistente de voz para Windows: esfera 3D que escuta pelo nome, executa na máquina e responde falando. Palavra de ativação treinada localmente. |
+| **[Trindade](https://github.com/SkotAlexsander/trindade)** | Espaço de trabalho para grupo pequeno: canais, voz, tela compartilhada, notas, tarefas e quadro colaborativo. |
+| **[Skills](https://github.com/SkotAlexsander/skills)** | Seis skills em português para o Claude Code — estudar com revisão espaçada, ler repositório em quarentena, desenhar sistema, treinar algoritmo medindo — e o Guia das Skills, com 223 skills medidas em tokens. |
 
 ---
 
@@ -147,7 +160,7 @@ Duas consequências no dia a dia:
 
 ---
 
-**[pixelmartins](https://skotalexsander.github.io/pixelmartins/)** ·
+**[pixelmartins.com](https://pixelmartins.com)** ·
 **[alexsandermmj@gmail.com](mailto:alexsandermmj@gmail.com)**
 
 <sub>`//` *estrutura e tempo*</sub>
