@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 394" width="900" height="394" role="img" aria-label="Ficha: ficha.dat">
   <title>Ficha — ficha.dat</title>
-  <desc>nome: Alex Martins · áreas: web · vídeo · automação · base: Brasil · pt-BR · materiais: estrutura e tempo · método: quebrar, consertar, refazer melhor · contato: alexsandermmj@gmail.com</desc>
+  <desc>nome: Alex Martins · áreas: web · vídeo · automação · base: Brasil · pt-BR · materiais: estrutura e tempo · método: quebrar, consertar, refazer melhor · contato: pixelmartins.com</desc>
   <defs>
     <radialGradient id="brilho" cx="18%" cy="88%" r="78%">
       <stop offset="0%" stop-color="#FFA92E" stop-opacity=".14"/>
@@ -50,12 +50,12 @@
     </clipPath>
     <clipPath id="c6">
       <rect x="32" y="302" width="0" height="38">
-        <animate attributeName="width" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;432.0;446.4;460.8;475.2;489.6;504.0;518.4;532.8;547.2;561.6;576.0" dur="1.28s" begin="8.28s" calcMode="discrete" fill="freeze"/>
+        <animate attributeName="width" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;432.0;446.4;460.8;475.2" dur="1.06s" begin="8.28s" calcMode="discrete" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="c7">
       <rect x="32" y="340" width="0" height="38">
-        <animate attributeName="width" values="0.0;14.4;28.8;43.2;57.6;72.0" dur="0.25s" begin="9.78s" calcMode="discrete" fill="freeze"/>
+        <animate attributeName="width" values="0.0;14.4;28.8;43.2;57.6;72.0" dur="0.25s" begin="9.56s" calcMode="discrete" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
@@ -117,25 +117,25 @@
     <animate attributeName="x" values="32.0;46.4;60.8;75.2;89.6;104.0;118.4;132.8;147.2;161.6;176.0;190.4;204.8;219.2;233.6;248.0;262.4;276.8;291.2;305.6;320.0;334.4;348.8;363.2;377.6;392.0;406.4;420.8;435.2;449.6;464.0;478.4;492.8;507.2;521.6;536.0;550.4;564.8;579.2;593.6;608.0;622.4;636.8;651.2;665.6;680.0;694.4;708.8;723.2;737.6;752.0;766.4" dur="1.63s" begin="6.43s" calcMode="discrete" fill="freeze"/>
   </rect>
   <g clip-path="url(#c6)">
-    <text x="32" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" xml:space="preserve"><tspan fill="#C8801E">  </tspan><tspan fill="#FFA92E">contato ...... </tspan><tspan fill="#EDEAE2">alexsandermmj@gmail.com</tspan></text>
+    <text x="32" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" xml:space="preserve"><tspan fill="#C8801E">  </tspan><tspan fill="#FFA92E">contato ...... </tspan><tspan fill="#EDEAE2">pixelmartins.com</tspan></text>
   </g>
   <rect x="32" y="306" width="14.4" height="28" fill="#FFA92E" opacity="0">
     <set attributeName="opacity" to=".85" begin="8.28s"/>
-    <set attributeName="opacity" to="0" begin="9.56s"/>
-    <animate attributeName="x" values="32.0;46.4;60.8;75.2;89.6;104.0;118.4;132.8;147.2;161.6;176.0;190.4;204.8;219.2;233.6;248.0;262.4;276.8;291.2;305.6;320.0;334.4;348.8;363.2;377.6;392.0;406.4;420.8;435.2;449.6;464.0;478.4;492.8;507.2;521.6;536.0;550.4;564.8;579.2;593.6;608.0" dur="1.28s" begin="8.28s" calcMode="discrete" fill="freeze"/>
+    <set attributeName="opacity" to="0" begin="9.34s"/>
+    <animate attributeName="x" values="32.0;46.4;60.8;75.2;89.6;104.0;118.4;132.8;147.2;161.6;176.0;190.4;204.8;219.2;233.6;248.0;262.4;276.8;291.2;305.6;320.0;334.4;348.8;363.2;377.6;392.0;406.4;420.8;435.2;449.6;464.0;478.4;492.8;507.2" dur="1.06s" begin="8.28s" calcMode="discrete" fill="freeze"/>
   </rect>
   <g clip-path="url(#c7)">
     <text x="32" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" xml:space="preserve"><tspan fill="#2FB6C4">&gt; </tspan><tspan fill="#EDEAE2">fim</tspan></text>
   </g>
   <rect x="32" y="344" width="14.4" height="28" fill="#FFA92E" opacity="0">
-    <set attributeName="opacity" to=".85" begin="9.78s"/>
-    <set attributeName="opacity" to="0" begin="10.03s"/>
-    <animate attributeName="x" values="32.0;46.4;60.8;75.2;89.6;104.0" dur="0.25s" begin="9.78s" calcMode="discrete" fill="freeze"/>
+    <set attributeName="opacity" to=".85" begin="9.56s"/>
+    <set attributeName="opacity" to="0" begin="9.81s"/>
+    <animate attributeName="x" values="32.0;46.4;60.8;75.2;89.6;104.0" dur="0.25s" begin="9.56s" calcMode="discrete" fill="freeze"/>
   </rect>
   <style>
     @keyframes pisca { 0%,49% { opacity:.9 } 50%,99% { opacity:0 } 100% { opacity:.9 } }
     @keyframes varredura { from { transform: translateY(0) } to { transform: translateY(396px) } }
-    .cursor { opacity:0; animation: pisca 1.1s step-end 10.03s 3 forwards }
+    .cursor { opacity:0; animation: pisca 1.1s step-end 9.81s 3 forwards }
     .varre { animation: varredura 5.5s linear 2 forwards }
     @media (prefers-reduced-motion: reduce) {
       .cursor { animation: none; opacity:.9 }
