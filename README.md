@@ -145,7 +145,7 @@ README o que falta para continuar.
 | [Explorador do Sistema Solar](https://github.com/SkotAlexsander/solarsys) | Parado desde ago/2026 (código de 03/08/2026). Funciona. |
 | [ecommerce-project](https://github.com/SkotAlexsander/ecommerce-project) | Vazio e arquivado desde ago/2025. |
 
-E mais **27 projetos privados** — sites de clientes, programas em andamento e estudos.
+E mais **28 projetos privados** — sites de clientes, programas em andamento e estudos.
 
 ---
 
